@@ -1,0 +1,21 @@
+Test site,Model,Hyperparameters
+Cleveland,Logistic Regression,{'C': 0.1}
+Cleveland,Random Forest,"{'max_depth': None, 'min_samples_leaf': 5}"
+Cleveland,XGBoost,"{'learning_rate': 0.05, 'max_depth': 2}"
+Cleveland,SVM,{'C': 1}
+Cleveland,MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 16)}"
+Hungary,Logistic Regression,{'C': 0.1}
+Hungary,Random Forest,"{'max_depth': 5, 'min_samples_leaf': 1}"
+Hungary,XGBoost,"{'learning_rate': 0.05, 'max_depth': 2}"
+Hungary,SVM,{'C': 1}
+Hungary,MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 16)}"
+Switzerland,Logistic Regression,{'C': 1}
+Switzerland,Random Forest,"{'max_depth': 5, 'min_samples_leaf': 1}"
+Switzerland,XGBoost,"{'learning_rate': 0.05, 'max_depth': 2}"
+Switzerland,SVM,{'C': 1}
+Switzerland,MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 16)}"
+VA Long Beach,Logistic Regression,{'C': 1}
+VA Long Beach,Random Forest,"{'max_depth': 5, 'min_samples_leaf': 1}"
+VA Long Beach,XGBoost,"{'learning_rate': 0.05, 'max_depth': 2}"
+VA Long Beach,SVM,{'C': 1}
+VA Long Beach,MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 16)}"
