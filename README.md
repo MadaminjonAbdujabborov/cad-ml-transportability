@@ -2,7 +2,7 @@
 
 Code and results for the manuscript:
 
-> Abdujabborov, M.; Jo'rayev, T.; Yakubov, J.; Ahmadaliyev, B.; Samatov, B.; Azimova, Z.
+> Abdujabborov, M.; Jo'rayev, T.; Ahmadaliyev, B.; Olimov, M.; Azimova, Z.; Azimjonov, J.
 > *Transportability and Calibration of Machine Learning Models for Predicting Coronary Artery Disease:
 > A Data Audit and Leave-One-Site-Out Validation Across Four Centers.*
 > Submitted to *BioMedInformatics* (MDPI), 2026.
